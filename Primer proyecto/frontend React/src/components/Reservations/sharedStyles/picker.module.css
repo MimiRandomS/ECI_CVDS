@@ -1,0 +1,11 @@
+.picker {
+  border: none;
+  background: none;
+  cursor: pointer;
+  outline: none;
+}
+
+:global(.react-datepicker__input-container) {
+  display: flex;
+  background: none;
+}
