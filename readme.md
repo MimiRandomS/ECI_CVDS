@@ -12,6 +12,10 @@ Este repositorio agrupa múltiples aplicaciones backend y frontend desarrolladas
 
 ECI_CVDS/
 │
+├── Laboratorios/
+│   ├── Lab02/
+│   └── Lab03/
+│
 ├── Parciales/
 │   ├── Primer Parcial/
 │   ├── Segundo Parcial/
@@ -23,6 +27,7 @@ ECI_CVDS/
 │   ├── Backend/
 │   ├── frontend HTML/
 │   └── frontend React/
+
 
 ````
 
